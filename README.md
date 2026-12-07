@@ -1,3 +1,7 @@
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
 # 📄 Resume Analyzer with Gemini 1.5 Flash
 
 ## Project contribution
