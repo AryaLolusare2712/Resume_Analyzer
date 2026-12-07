@@ -1,7 +1,3 @@
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
 # 📄 Resume Analyzer with Gemini 1.5 Flash
 
 ## Project contribution
@@ -95,3 +91,6 @@ uvicorn app:app --reload
 ```
 Visit: http://localhost:8000
 
+## License
+
+This project is licensed under the [MIT License](LICENSE).
